@@ -1,0 +1,152 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --Green-500: hsl(158, 36%, 37%);
+    --Green-700: hsl(158, 42%, 18%);
+    --Black: hsl(212, 21%, 14%);
+    --Grey: hsl(228, 12%, 48%);
+    --Cream: hsl(30, 38%, 92%);
+    --White: hsl(0, 0%, 100%);
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.875em;
+}
+
+.container {
+    background-color: var(--Cream);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+
+.container .card {
+    background-color: var(--White);
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+.container .card picture {
+    flex: 1;
+}
+
+.container .card picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.container .card .text {
+    flex: 1;
+    padding: 32px;
+}
+
+.container .card .text .header p:first-child {
+    color: var(--Grey);
+    font-size: 0.875rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+
+}
+
+.container .card .text .header h1 {
+    font-family: "Fraunces", serif;
+    font-weight: 700;
+    font-size: 2rem;
+    color: var(--Black);
+    line-height: 1;
+    margin-bottom: 34px;
+}
+
+.container .card .text .header p:last-child {
+    color: var(--Grey);
+    font-size: 0.875rem;
+    line-height: 1.4rem;
+    margin-bottom: 38px;
+
+}
+
+.container .card .price p {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 32px;
+}
+
+.container .card .price span {
+    font-family: "Fraunces";
+    font-size: 2rem;
+    color: var(--Green-500);
+    font-weight: 700;
+}
+
+.container .card .price del {
+    color: var(--Grey);
+    font-size: 0.8125rem;
+    align-self: center;
+}
+
+
+button {
+    background-color: var(--Green-500);
+    width: 100%;
+    height: 48px;
+    border-radius: 8px;
+    color: var(--White);
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+button:hover {
+    background-color: var(--Green-700);
+}
+
+footer {
+    background-color: var(--Green-500);
+    text-align: center;
+    margin-top: -16px;
+    color: var(--Black)
+}
+
+footer a {
+    text-decoration: none;
+    color: var(--White);
+
+
+}
+
+@media (max-width:48em) {
+    .container {
+        padding: 12.5px;
+    }
+
+    .container .card {
+        flex-direction: column;
+    }
+
+    footer {
+        margin: 0;
+    }
+
+}
