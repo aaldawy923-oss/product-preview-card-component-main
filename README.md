@@ -31,8 +31,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [https://github.com/aaldawy923-oss/product-preview-card-component-main/edit/main]
-- Live Site URL: [https://aaldawy923-oss.github.io/product-preview-card-component-main/]
+- Solution URL: https://github.com/aaldawy923-oss/product-preview-card-component-main/edit/main
+- Live Site URL: https://aaldawy923-oss.github.io/product-preview-card-component-main/
 
 ## My process
 
