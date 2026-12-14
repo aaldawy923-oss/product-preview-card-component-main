@@ -32,7 +32,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [ADD YOUR REPOSITORY URL HERE](https://github.com/aaldawy923-oss/product-preview-card-component-main/edit/main)
-- Live Site URL: [ADD YOUR LIVE SITE URL HERE](https://your-live-site-url.com)
+- Live Site URL: [ADD YOUR LIVE SITE URL HERE](https://aaldawy923-oss.github.io/product-preview-card-component-main/)
 
 ## My process
 
